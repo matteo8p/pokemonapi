@@ -4,8 +4,8 @@ export class PokemonClient {
   async listGenerations(params: { limit?: number; offset?: number } = {}): Promise<ListResponse<NamedAPIResource>> {
     try {
       const url = new URL("https://pokeapi.co/api/v2/generation/");
-      if (typeof params.limit === "number") url.searchParams.set("limit", String(params.limit));
-      if (typeof params.offset === "number") url.searchParams.set("offset", String(params.offset));
+      if (params.limit) url.searchParams.set("limit", String(params.limit));
+      if (params.offset) url.searchParams.set("offset", String(params.offset));
 
       const response = await fetch(url);
       if (!response.ok) {
@@ -48,8 +48,8 @@ export class PokemonClient {
   async listPokemon(params: { limit?: number; offset?: number } = {}): Promise<ListResponse<NamedAPIResource>> {
     try {
       const url = new URL("https://pokeapi.co/api/v2/pokemon/");
-      if (typeof params.limit === "number") url.searchParams.set("limit", String(params.limit));
-      if (typeof params.offset === "number") url.searchParams.set("offset", String(params.offset));
+      if (params.limit) url.searchParams.set("limit", String(params.limit));
+      if (params.offset) url.searchParams.set("offset", String(params.offset));
 
       const response = await fetch(url);
       if (!response.ok) {
