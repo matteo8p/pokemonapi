@@ -1,0 +1,7 @@
+node_modules
+coverage
+.vite
+dist
+*.tsbuildinfo
+examples/vite-app/node_modules
+examples/vite-app/dist
