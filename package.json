@@ -1,0 +1,52 @@
+{
+  "name": "matteo8p/pokemonsdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the Pokemon API",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:integration": "vitest run tests/integration",
+    "dev:example": "npm --prefix examples/vite-app run dev",
+    "build:example": "npm --prefix examples/vite-app run build"
+  },
+  "keywords": [
+    "pokemon",
+    "pokeapi",
+    "sdk",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matteo8p/pokemonapi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/matteo8p/pokemonapi/issues"
+  },
+  "homepage": "https://github.com/matteo8p/pokemonapi#readme",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.4"
+  }
+}
