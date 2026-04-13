@@ -108,6 +108,13 @@ const gen = await client.getGenerationByName("generation-iv");
 
 `GET https://pokeapi.co/api/v2/generation/{name}/`
 
+## Testing 
+Our tests are written in Vitest. To run all integration tests, run the command in terminal: 
+
+```
+npm run test
+```
+
 ## Design Decisions
 ### Type safety 
 When it comes to creating a Typescript SDK, I wanted everything to be type safe. This meant that every function return value must have a set type. There's a lot of types and data to pull from, but I found a site that provides these types [here](https://pokenode-ts.vercel.app/).
